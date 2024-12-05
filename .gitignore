@@ -1,0 +1,9 @@
+target/
+**/target/
+.idea/
+*.iml
+.settings/
+.project
+.classpath
+*.log
+.flattened-pom.xml
