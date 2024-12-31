@@ -10,6 +10,11 @@
   <name>audit-chain-hash</name>
   <description>Deterministic SHA-256 audit append chain for agent evidence exports.</description>
   <url>https://github.com/CrypticCO/audit-chain-hash</url>
+  <scm>
+    <connection>scm:git:https://github.com/CrypticCO/audit-chain-hash.git</connection>
+    <developerConnection>scm:git:git@github.com:CrypticCO/audit-chain-hash.git</developerConnection>
+    <url>https://github.com/CrypticCO/audit-chain-hash</url>
+  </scm>
   <licenses>
     <license>
       <name>MIT</name>
